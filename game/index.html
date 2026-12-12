@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE MONSOON ARCHIVE — 12 flooded halls, 48 tide gates, 36 ledgers</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123B3C'/%3E%3Cpath d='M4 22h24l-5 6H9z' fill='%23FFC400'/%3E%3Cpath d='M16 22V6l9 14z' fill='%23E8D9B0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="920" height="800" aria-label="The Monsoon Archive maze"></canvas>
+  <aside id="night-ledger" aria-label="Buku Jaga Malam, the night ledger">
+    <h1>BUKU JAGA MALAM</h1>
+    <p class="sub">night ledger · Sari, harbour archivist</p>
+    <div id="tide-clock">22:04</div>
+    <p class="clock-sub">pasang tertinggi — highest tide <b>04:40</b></p>
+    <p id="hall-line">Balai 1 dari 12</p>
+    <div class="water-row"><span>🌊 air / water</span><b id="water-pct">12%</b></div>
+    <div class="water-track"><div id="water-bar"></div></div>
+    <p id="tide-stage">air naik — tide rising</p>
+    <canvas id="map" width="324" height="188" aria-label="Map that fills as you go"></canvas>
+    <div class="counters">
+      <div><span>👣 langkah / steps</span><b id="steps">0</b></div>
+      <div><span>⏱ hall time left</span><b id="hall-time">02:22</b></div>
+      <div class="wide"><span>buku induk / ledgers</span><b id="ledgers">▢▢▢ 0/3</b></div>
+    </div>
+    <p id="gates-line">🚪 gates open 0/2</p>
+    <p id="tools-line">🪔 oil 100%</p>
+    <p id="objective">Rescue 3 ledgers, reach the yellow boat ⛵</p>
+    <blockquote id="ledger-note">“Rain on the roof, water at the door.”</blockquote>
+    <p class="controls"><b>WASD</b> move · <b>Shift</b> sprint · <b>E</b> lever/ledger · <b>Q</b> flare ·
+      <b>Tab</b> atlas · <b>R</b> restart · <b>M</b> mute · click map = chalk ✕</p>
+    <p id="totals-line">12 halls · 48 tide gates · 24 sluice levers · 36 ledgers · 3 endings</p>
+  </aside>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
